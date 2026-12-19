@@ -3,9 +3,9 @@ celery==5.7.0
 channels==4.3.2
 channels-redis==4.3.0
 django-easy-select2==1.5.8
-django-import-export==4.4.6
+django-import-export==4.4.8
 Django==6.1.4
-django-phonenumber-field==9.0.0
+django-phonenumber-field==9.1.0
 django-redis==7.0.0
 django-scheduler @ git+https://github.com/whoisearth/django-scheduler
 django-widget-tweaks==1.6.0
@@ -17,5 +17,5 @@ phonenumbers==9.0.45
 psycopg2-binary==2.9.13
 pytz==2026.6
 requests==2.34.2
-social-auth-app-django==8.2.0
-social-auth-core==7.3.0
+social-auth-app-django==8.3.0
+social-auth-core==7.4.0
