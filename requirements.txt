@@ -8,12 +8,12 @@ Django==6.1.4
 django-phonenumber-field==9.1.0
 django-redis==7.0.0
 django-scheduler @ git+https://github.com/whoisearth/django-scheduler
-django-widget-tweaks==1.6.0
+django-widget-tweaks==1.7.0
 geoip2==5.4.0
 google-cloud-automl==2.21.0
 gunicorn==27.0.1
 Pillow==13.0.0
-phonenumbers==9.0.45
+phonenumbers==9.0.46
 psycopg2-binary==2.9.13
 pytz==2026.6
 requests==2.34.2
